@@ -1,0 +1,105 @@
+﻿{
+    "extra": {
+        "fatal_item_ids": [],
+        "logid": "2025092716190636DD51BBDCDD7904AA7D",
+        "now": 1758989946000
+    },
+    "hasMore": true,
+    "isTruncated": false,
+    "log_pb": {
+        "impr_id": "2025092716190636DD51BBDCDD7904AA7D"
+    },
+    "minCursor": 1746512321,
+    "statusCode": 0,
+    "status_code": 0,
+    "status_msg": "",
+    "total": 314,
+    "userList": [
+        {
+            "stats": {
+                "diggCount": 432,
+                "followerCount": 63,
+                "followingCount": 472,
+                "friendCount": 0,
+                "heart": 9,
+                "heartCount": 9,
+                "videoCount": 0
+            },
+            "statsV2": {
+                "diggCount": "432",
+                "followerCount": "63",
+                "followingCount": "472",
+                "friendCount": "0",
+                "heart": "9",
+                "heartCount": "9",
+                "videoCount": "0"
+            },
+            "user": {
+                "UserStoryStatus": 0,
+                "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=a935b915&x-expires=1759161600&x-signature=wl30%2BWOSBeppL7xZVIlkr4AEcy8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+                "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=f7e3f34c&x-expires=1759161600&x-signature=b1tq3Kwai2pbXDeL01h%2Bb8E%2Ft0E%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+                "avatarThumb": "https://p19-common-sign.tiktokcdn-us.com/musically-maliva-obj/1594805258216454~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=861eaee1&x-expires=1759161600&x-signature=MePPQrV%2BJOZw0f5wNpS3471z4sM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+                "commentSetting": 0,
+                "downloadSetting": 0,
+                "duetSetting": 0,
+                "ftc": false,
+                "id": "7486077268831175723",
+                "isADVirtual": false,
+                "nickname": "user81370931145",
+                "openFavorite": false,
+                "privateAccount": false,
+                "relation": 0,
+                "secUid": "MS4wLjABAAAAtLZ4ujphcogs-r471a6d3sr9JWOI4LaFVOvLjHvs3c1Zo4TZxmDFeKv-6dlQJUXG",
+                "secret": false,
+                "signature": "No bio yet",
+                "stitchSetting": 0,
+                "ttSeller": false,
+                "uniqueId": "lorenzo.nixon4",
+                "verified": false
+            }
+        },
+        {
+            "stats": {
+                "diggCount": 69800,
+                "followerCount": 592,
+                "followingCount": 10000,
+                "friendCount": 0,
+                "heart": 1039,
+                "heartCount": 1039,
+                "videoCount": 59
+            },
+            "statsV2": {
+                "diggCount": "69759",
+                "followerCount": "592",
+                "followingCount": "10000",
+                "friendCount": "0",
+                "heart": "1039",
+                "heartCount": "1039",
+                "videoCount": "59"
+            },
+            "user": {
+                "UserStoryStatus": 0,
+                "avatarLarger": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4962b9ad9b65d07091341f6a5bbe6c38~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=7f09b28d&x-expires=1759161600&x-signature=pQ0HYwknKCRVscak9%2Fid7k%2Bk7QQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+                "avatarMedium": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4962b9ad9b65d07091341f6a5bbe6c38~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=d111c116&x-expires=1759161600&x-signature=NI9aR0cFIC6Bg5k2A99qgFxfUqc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+                "avatarThumb": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4962b9ad9b65d07091341f6a5bbe6c38~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=8a432518&x-expires=1759161600&x-signature=abbdsZsgZw6wI%2BnIuyrvqC%2B5zUI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+                "commentSetting": 0,
+                "downloadSetting": 0,
+                "duetSetting": 0,
+                "ftc": false,
+                "id": "7343561652934427666",
+                "isADVirtual": false,
+                "nickname": "Courts🩵",
+                "openFavorite": false,
+                "privateAccount": false,
+                "relation": 0,
+                "secUid": "MS4wLjABAAAAXFAoJheO20qJ_Ik9jrKc480wXsF65PuFvO_Y9tykEN_j2U60_sp1acXw6ca2-YHS",
+                "secret": false,
+                "signature": "Archie👩‍🍼\nGracie👩‍🍼",
+                "stitchSetting": 0,
+                "ttSeller": false,
+                "uniqueId": "courts8229",
+                "verified": false
+            }
+        }
+    ]
+}

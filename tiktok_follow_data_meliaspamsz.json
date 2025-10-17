@@ -1,0 +1,39 @@
+{
+  "username": "meliawantsutostfu",
+  "followers": {
+    "timestamp": "2025-10-01T09:14:38.093388Z",
+    "type": "followers",
+    "url": "https://webcast.us.tiktok.com/webcast/feed/?WebIdLastTime=1758860262&aid=1988&app_language=en&app_name=tiktok_web&browser_language=en-US&browser_name=Mozilla&browser_online=true&browser_platform=Win32&browser_version=5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F140.0.0.0%20Safari%2F537.36&channel=tiktok_web&channel_id=42&content_type=1&cookie_enabled=true&data_collection_enabled=true&device_id=7554247286759573022&device_platform=web_pc&device_type=web_h264&focus_state=true&from_page=user&hidden_banner=true&history_len=2&is_fullscreen=false&is_page_visible=true&max_time=0&odinId=7545899171128886286&os=windows&priority_region=US&referer=&region=US&req_from=pc_web_side_follow_default&screen_height=720&screen_width=1280&tz_name=America%2FNew_York&user_is_login=true&webcast_language=en&msToken=AaGcF0PUI0-zc5eLVuBGCaHMxOHLbGg7vbfeKR4olPpJgSe8GbGy6Xk2WTgsxVpKwPqL8Klh-x9L4NPznirZ0r9eeDpVL8hhSluSkWdeFDHwC6tE9v_pNWihPxTVN-nLS5cPLUh_e6z0F0WTiNQ9IOMV&X-Bogus=DFSzswVYLjtANSe7C9EyLYgYhyGa&X-Gnarly=MKzMHBRZpLGiJWt8p7ZTJ2r1p3B9FlHPvA85pv2Ij4Th9IVD8Hg2BG7KQ6VjlWjR5alvRkaux4XTaGvzn8oPnz19BgVAcb2Rcg80NPwtSU/VFO9nV1dspe0mf/4YHOJFCWDA8yYoIOOZnuNju7GAJ2usMqQqHz5zBj2ot/jeXPyM3pM0Ew54tLc2-aXRtRPK73UZh-vCC2vXDdORHy9Uy4VS8iKh6PPQ3-KJgDsm9NYnnmCzlGOh-OPxnpgtU-o3F0a9Awz/M64XmlprmBdRS57PHJ8/3/amiwbBBuMT3EMz",
+    "payload": {
+      "status_code": 0,
+      "extra": {
+        "log_pb": {
+          "impr_id": "2025100109143735E7A7008885F98A36A5"
+        },
+        "cost": 11,
+        "max_time": 1759310077314,
+        "banner": {},
+        "unread_extra": "{\"channel_id\":42,\"req_from\":\"pc_web_side_follow_default\",\"gen_time\":1759310077,\"is_backup\":0}",
+        "now": 1759310077314
+      }
+    }
+  },
+  "following": {
+    "timestamp": "2025-10-01T09:20:23.930728Z",
+    "type": "following",
+    "url": "https://webcast.us.tiktok.com/webcast/feed/?WebIdLastTime=1758860262&aid=1988&app_language=en&app_name=tiktok_web&browser_language=en-US&browser_name=Mozilla&browser_online=true&browser_platform=Win32&browser_version=5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F140.0.0.0%20Safari%2F537.36&channel=tiktok_web&channel_id=42&content_type=1&cookie_enabled=true&data_collection_enabled=true&device_id=7554247286759573022&device_platform=web_pc&device_type=web_h264&focus_state=true&from_page=user&hidden_banner=true&history_len=2&is_fullscreen=false&is_page_visible=true&max_time=0&odinId=7545899171128886286&os=windows&priority_region=US&referer=&region=US&req_from=pc_web_side_follow_default&screen_height=720&screen_width=1280&tz_name=America%2FNew_York&user_is_login=true&webcast_language=en&msToken=kUKfyJeu8Q3LYmXmnzoQAiuX72eCEn1J_Z1dMlAhkPqfuu8UJ3ydhxI9TlXjPFjVS9f4oCobVSc1Usj2Rrp3SM4Zn0v7-D89IhN2Rl0mkw6fH-Fa_RTjp6Enc0B9k_Zisua4UfiPKgYVOU4CdZNOpGd8&X-Bogus=DFSzswVY2f2ANSe7C9E9/RgYhyVz&X-Gnarly=M/ZxLYTqULhZd2/ViHeu9UhEOyanmZzQ62IXioIMYjOq2nc89C2CWS/yXYu-hNsGHhrjHCY5/9Ir9JXOzecqmg30CiQR1KRavDY76ahhXBAIP0alGLpiMw2KB4tupngSF59V7IY3AKwJtQ/m/wDKc1qpdU0qDOmCQS9CdrNgn8VmRomNAy9koknsCtJqPUI-ypUDDq8nPoxXXXmuWCmF2a3doEd8CZT/9mIQ5z6eTt9YMgF7vngbRXsHL1AE-ZNIT4CIG4yXuWEew7rqgWeyy8tPazPeM6KeMft/6S78ZZcD",
+    "payload": {
+      "status_code": 0,
+      "extra": {
+        "log_pb": {
+          "impr_id": "2025100109202272E246959EBEF37E5DFB"
+        },
+        "cost": 11,
+        "max_time": 1759310423050,
+        "banner": {},
+        "unread_extra": "{\"channel_id\":42,\"req_from\":\"pc_web_side_follow_default\",\"gen_time\":1759310423,\"is_backup\":0}",
+        "now": 1759310423050
+      }
+    }
+  }
+}

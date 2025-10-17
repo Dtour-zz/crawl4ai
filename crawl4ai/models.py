@@ -253,8 +253,13 @@ class CrawlResult(BaseModel):
         requirements change, this is where you would update the logic.
         """
         result = super().model_dump(*args, **kwargs)
+        if "fit_html" in result:
+            if self._markdown is not None:
+                result["fit_html"] = self._markdown.fit_html
+            else:
+                result["fit_html"] = None
         if self._markdown is not None:
-            result["markdown"] = self._markdown.model_dump() 
+            result["markdown"] = self._markdown.model_dump()
         return result
 
 class StringCompatibleMarkdown(str):
